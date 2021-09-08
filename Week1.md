@@ -122,6 +122,7 @@ print(type(l[1])) #l[1] is of class 'int'
 # Lec 6
 
 *Use print(x, type(x)) to check the value and datatype of x*
+
 bool has only 2 values 'True' and 'False'
 ```python
 b1 = True #class of b1 datatype is 'bool'(Boolean)
