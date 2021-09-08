@@ -489,7 +489,7 @@ print(roll)
 print(inst)
 ```
 GrPA 5:
-Accept two positive integers x and y as input. Print the number of digits in xy. You should be able to solve this problem using the concepts covered in week-1.
+Accept two positive integers x and y as input. Print the number of digits in x^y. You should be able to solve this problem using the concepts covered in week-1.
 ```python
 m = int(input())
 n = int(input())
