@@ -1,65 +1,83 @@
+# Lec 1
+
+## print() is the simplest command and shows us output in console
 ```python
-####Lec 1
-
-#print() is the simplest command and shows us output in console
 print("Hello World")
+```
+# Lec 2
 
-##################################################################
-####Lec 2
-
-# We can have have various strings in same print()
+## We can have have various strings in same print()
+```python
 print("Hello","Hi","Namaste")
-
-# Not just strings we can also include numbers and decimals too
+```
+## Not just strings we can also include numbers and decimals too
+```python
 print(10, 20.5, "Hi")
-
-##################################################################
-###Lec 3
-
+```
+# Lec 3
+```python
 print("Enter a number: ")
-n=int(input()) #input() is used to get input from the user
-
-# n is variable and is used in mathamatical operations
+```
+## input() is used to get input from the user
+```python
+n=int(input()) 
+```
+## n is variable and is used in mathamatical operations
+```python
 print(n)
 print(n+1)
 print(n+2)
-
-##################################################################
-###Lec 4
-
+```
+# Lec 4
+```python
 print("Enter your name: ")
-s = str(input()) #name is string (str)
-
+```
+## name is string (str)
+```python
+s = str(input()) 
+```
+```python
 print("Enter a number: ")
-n = int(input()) #number is int
-
+```
+## number is int
+```python
+n = int(input()) 
+```
+```python
 print("Enter a fractional number: ")
-f = float(input()) #fractional number is float
-
-#example to use all variables
+```
+## fractional number is float
+```python
+f = float(input())
+```
+##example to use all variables
+```python
 print("Hi",s,"your entered number",n,"and",f)
-
-#merging input statment with print statment giving same result
+```
+### merging input statment with print statment giving same result
+```python
 ss = str(input("Enter your name: "))
 nn = int(input("Enter a number: "))
 ff = float(input("Enter a fractional number: "))
 print("Hi",ss,"your entered number",nn,"and",ff)
-
-#change on variable mid-code
+```
+## change on variable mid-code
+```python
 ff = 52 #here "ff" is variable and "52" in litral 
 print("Your ff varialbe in now changed to",ff)
 ff=ff+1
 print("Your ff varialbe in now changed to",ff)
-
-#example
+```
+## example
+```python
 r = int(input("Enter the Radius of the Circle: "))
 area = 3.14*r*r
 #here '3.14' is litrall and 'r' is variable as '3.14' remains same for all iterations whereas 'r' changes
 print("Area of the Entered Circle is",area)
+```python
 
-##################################################################
-###Lec 5
-
+# Lec 5
+```python
 n=10 #it is an interger
 print(n)
 
@@ -403,6 +421,3 @@ def process(x,y):
 
 o = process(M,N)
 print(o)
-
-##########################The End#################################
-```
