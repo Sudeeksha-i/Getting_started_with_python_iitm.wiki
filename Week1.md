@@ -1,74 +1,81 @@
 # Lec 1
 
-## print() is the simplest command and shows us output in console
+print() is the simplest command and shows us output in console
 ```python
 print("Hello World")
 ```
+
 # Lec 2
 
-## We can have have various strings in same print()
+We can have have various strings in same print()
 ```python
-print("Hello","Hi","Namaste")
+print("Hello", "Hi", "Namaste")
 ```
-## Not just strings we can also include numbers and decimals too
+
+Not just strings we can also include numbers and decimals too
 ```python
 print(10, 20.5, "Hi")
 ```
+
 # Lec 3
 ```python
 print("Enter a number: ")
 ```
-## input() is used to get input from the user
+
+input() is used to get input from the user
 ```python
 n=int(input()) 
 ```
-## n is variable and is used in mathamatical operations
+
+n is variable and is used in mathamatical operations
 ```python
 print(n)
 print(n+1)
 print(n+2)
 ```
+
 # Lec 4
+
+Name is string (str)
 ```python
 print("Enter your name: ")
-```
-## name is string (str)
-```python
 s = str(input()) 
 ```
+
+Number is int
 ```python
 print("Enter a number: ")
-```
-## number is int
-```python
 n = int(input()) 
 ```
+
+Fractional number is float
 ```python
 print("Enter a fractional number: ")
-```
-## fractional number is float
-```python
 f = float(input())
 ```
-##example to use all variables
+
+Example to use all variables
 ```python
-print("Hi",s,"your entered number",n,"and",f)
+print("Hi", s, "your entered number", n, "and", f)
 ```
-### merging input statment with print statment giving same result
+
+Merging input statment with print statment giving same result
 ```python
 ss = str(input("Enter your name: "))
 nn = int(input("Enter a number: "))
 ff = float(input("Enter a fractional number: "))
 print("Hi",ss,"your entered number",nn,"and",ff)
 ```
-## change on variable mid-code
+
+Change on variable mid-code
 ```python
 ff = 52 #here "ff" is variable and "52" in litral 
 print("Your ff varialbe in now changed to",ff)
 ff=ff+1
 print("Your ff varialbe in now changed to",ff)
 ```
-## example
+
+Example
 ```python
 r = int(input("Enter the Radius of the Circle: "))
 area = 3.14*r*r
