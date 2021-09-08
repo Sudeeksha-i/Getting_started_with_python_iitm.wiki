@@ -1,13 +1,13 @@
 # Lec 1
 
-print() is the simplest command and shows us output in console
+```print()``` is the simplest command and shows us output in console
 ```python
 print("Hello World")
 ```
 
 # Lec 2
 
-We can have have various strings in same print()
+We can have have various strings in same ```print()```
 ```python
 print("Hello", "Hi", "Namaste")
 ```
@@ -22,12 +22,12 @@ print(10, 20.5, "Hi")
 print("Enter a number: ")
 ```
 
-input() is used to get input from the user
+```input()``` is used to get input from the user
 ```python
 n=int(input()) 
 ```
 
-n is variable and is used in mathematical operations
+```n``` is variable and is used in mathematical operations
 ```python
 print(n)
 print(n+1)
@@ -36,19 +36,19 @@ print(n+2)
 
 # Lec 4
 
-Name is string (*str*)
+Name is string (```str```)
 ```python
 print("Enter your name: ")
 s = str(input()) 
 ```
 
-Number is integer (*int*)
+Number is integer (```int```)
 ```python
 print("Enter a number: ")
 n = int(input()) 
 ```
 
-Fractional number is floating number (*float*)
+Fractional number is floating number (```float```)
 ```python
 print("Enter a fractional number: ")
 f = float(input())
@@ -59,7 +59,7 @@ Example to use all variables from above
 print("Hi", s, "your entered number", n, "and", f)
 ```
 
-Merging input statement with print statement like below gives same result
+Merging ```input()``` statement with ```print()``` statement like below gives same result
 ```python
 ss = str(input("Enter your name: "))
 nn = int(input("Enter a number: "))
@@ -95,7 +95,7 @@ s = "IITMOD" #it is a string
 print(s)
 ```
 
-type(x) tells class of x
+```type(x)``` tells class of ```x```
 ```python
 print(type(n))
 
@@ -113,7 +113,7 @@ print(l[2]) #displays 3rd element of l
 #Note: Computer starts counting from 0
 ```
 
-l is of class 'list'
+```l``` is of class ```list```
 ```python
 print(type(l))
 print(type(l[1])) #l[1] is of class 'int'
@@ -121,9 +121,9 @@ print(type(l[1])) #l[1] is of class 'int'
 
 # Lec 6
 
-*Use print(x, type(x)) to check the value and datatype of x*
+*Use ```print(x, type(x))``` to check the value and datatype of x*
 
-bool has only 2 values 'True' and 'False'
+```bool``` has only 2 values ```True``` and ```False```
 ```python
 b1 = True #class of b1 datatype is 'bool'(Boolean)
 b2 = False
@@ -188,10 +188,9 @@ m = 7
 o = l/m
 print(o) #o is float inspite l and m being int
 ```
-##################################################################
 # Lec 8
 
-Arithimetic Operators (+, -, *, /, //, %, **)
+Arithimetic Operators ```(+, -, *, /, //, %, **)```
 ```python
 a = 3
 b = 2
@@ -211,9 +210,9 @@ print("Exponential", a ** b) #result = 9
 # gives the value of a power b.  i.e a^b
 ```
 
-Relational Operators (>, <, >=, <=, ==, !=)
+Relational Operators ```(>, <, >=, <=, ==, !=)```
 
-Relational operators always giive 'bool' value
+*Relational operators always give ```bool``` value*
 ```python
 print("Greater than", 5 > 10) #result = False
 print("Greater than", 10 > 5) #result = True
@@ -236,10 +235,11 @@ print("Not equal to", 5 != 5) #result = False
 print("Not equal to", 5 != 50) #result = True
 ```
 
-Logical Operatiors (and, or, not)
+Logical Operatiors ```(and, or, not)```
 
 
-and = '*' (1*1=1, 1*0=0, 0*1=0, 0*0=0)
+```and``` = ' * ' ```(1*1=1, 1*0=0, 0*1=0, 0*0=0)```
+
 ```python
 print(True and True) #result = True
 print(True and False) #result = False
@@ -247,7 +247,7 @@ print(False and True) #result = False
 print(False and False) #result = False
 ```
 
-or = '+' (1+1=1, 1+0=1, 0+1=1, 0+0=0)
+```or``` = ' + ' ```(1+1=1, 1+0=1, 0+1=1, 0+0=0)```
 ```python
 print(True or True) #result = True
 print(True or False) #result = True
@@ -255,7 +255,7 @@ print(False or True) #result = True
 print(False or False) #result = False
 ```
 
-not = inverse
+```not``` = inverse
 ```python
 print(not(True)) #result = False
 print(not False) #result = True #the '()' is not mandatory
@@ -273,13 +273,17 @@ print(s+t) #it will concatenate
 print(s[0]) #prints 1st letter
 print(s[1]) #prints 2nd letter
 
+print(s-t) #does not work/exist
+```
+String Slicing
+```python
 print(s[1:3]) #prints letters from 2nd to 3rd i.e. 'of'
 print(s[1:5]) #prints letters form 2nd to 5th i.e. 'offe'
 print(s[3:5]) #prints letters form 4th to 5th i.e. 'fe'
 #This is called String Slicing
-
-#print(s-t) #does not work
-
+```
+Indexing
+```python
 z = '0123456789'
 a = z[4] #this is called 'Indexing'
 b = z[7]
@@ -288,7 +292,7 @@ print(b) #prints 7
 print(a+b) #prints 47. Does not print 11 as 'a' and 'b' are one letter strings.
 c = int(a)
 d = int(b)
-print(c+d) #prints 11 after changeing datatype
+print(c+d) #prints 11 after changing datatype
 ```
 Example
 ```python
@@ -301,11 +305,14 @@ print(h) #prints 11
 ```
 
 # Lec 10
+Concatenation
 ```python
 s = "Good"
 print(s*5) #prints 'Good' 5 times in catenation
 print(s[0]*5) #prints 'G' 5 times
-
+```
+```str``` comparison
+```python
 print(s == "Good") #Result = True
 print(s =="good") #Result = False
 
@@ -349,7 +356,7 @@ print(a[-6]) #prints p
 b = 'ancawoqhmxwrhfdacvribvyreaugiafcwniamghia'
 print(b[100]) #shows error "IndexError: string index out of range" as 100 letter not there
 ```
-len(x) displays the length of variable x
+```len(x)``` displays the length of variable ```x```
 ```python
 print(len(b)) #prints total number of letters in b i.e 41
 
