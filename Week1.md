@@ -27,7 +27,7 @@ input() is used to get input from the user
 n=int(input()) 
 ```
 
-n is variable and is used in mathamatical operations
+n is variable and is used in mathematical operations
 ```python
 print(n)
 print(n+1)
@@ -36,30 +36,30 @@ print(n+2)
 
 # Lec 4
 
-Name is string (str)
+Name is string (*str*)
 ```python
 print("Enter your name: ")
 s = str(input()) 
 ```
 
-Number is int
+Number is integer (*int*)
 ```python
 print("Enter a number: ")
 n = int(input()) 
 ```
 
-Fractional number is float
+Fractional number is floating number (*float*)
 ```python
 print("Enter a fractional number: ")
 f = float(input())
 ```
 
-Example to use all variables
+Example to use all variables from above
 ```python
 print("Hi", s, "your entered number", n, "and", f)
 ```
 
-Merging input statment with print statment giving same result
+Merging input statement with print statement like below gives same result
 ```python
 ss = str(input("Enter your name: "))
 nn = int(input("Enter a number: "))
@@ -67,25 +67,25 @@ ff = float(input("Enter a fractional number: "))
 print("Hi",ss,"your entered number",nn,"and",ff)
 ```
 
-Change on variable mid-code
+Change of variable mid-code
 ```python
-ff = 52 #here "ff" is variable and "52" in litral 
-print("Your ff varialbe in now changed to",ff)
+ff = 52 #here "ff" is variable and "52" in literal 
+print("Your ff variable in now changed to",ff)
 ff=ff+1
-print("Your ff varialbe in now changed to",ff)
+print("Your ff variable in now changed to",ff)
 ```
 
 Example
 ```python
 r = int(input("Enter the Radius of the Circle: "))
 area = 3.14*r*r
-#here '3.14' is litrall and 'r' is variable as '3.14' remains same for all iterations whereas 'r' changes
-print("Area of the Entered Circle is",area)
-```python
+#here '3.14' is literal and 'r' is variable as '3.14' remains same for all iterations whereas 'r' changes
+print("Area of the Entered Circle is", area)
+```
 
 # Lec 5
 ```python
-n=10 #it is an interger
+n=10 #it is an integer
 print(n)
 
 f = 6.3 #it is a decimal number
@@ -93,33 +93,42 @@ print(f)
 
 s = "IITMOD" #it is a string 
 print(s)
+```
 
+type(x) tells class of x
+```python
 print(type(n))
-#here type(x) tells class of x
 
 print("n is of type:",type(n))
 print("f is of type:",type(f)) #float is a floating number i.e. Number other than interger
 print("s is of type:",type(s))
+```
 
+```python
 l = [10,20,30]
 print(l) #displays all l
 print(l[0]) #displays 1st element of l
 print(l[1]) #displays 2nd element of l
 print(l[2]) #displays 3rd element of l
 #Note: Computer starts counting from 0
+```
 
-print(type(l)) #l is of class 'list'
-
+l is of class 'list'
+```python
+print(type(l))
 print(type(l[1])) #l[1] is of class 'int'
+```
 
-##################################################################
-###Lec 6
+# Lec 6
 
-#use print(x, type(x)) to check the value and datatype of x
-
+*Use print(x, type(x)) to check the value and datatype of x*
+bool has only 2 values 'True' and 'False'
+```python
 b1 = True #class of b1 datatype is 'bool'(Boolean)
-b2 = False #bool has only 2 values 'True' and 'False'
-
+b2 = False
+```
+Datatype Conversions in python with examples
+```python
 a = int(5.7) #here 5.7 is converted to int by dropping '.7' thus reulting to "5"
 #Note : It does not round off. It just drops the decimal part
 b = int("10") #here the str '10' is converted to int "10"
@@ -144,10 +153,10 @@ m = bool("0") #str '0' gives the bool value of 'True'
 
 #bool has value of 'True' for all str except empty str
 n = bool("") #bool value in 'False'
+```
 
-##################################################################
-###Lec 7
-
+# Lec 7
+```python
 n = 3*2
 print(n) #prints '6'
 
@@ -327,43 +336,50 @@ print(b[100]) #shows error "IndexError: string index out of range" as 100 letter
 print(len(b)) #prints total number of letters in b i.e 41
 
 print(b[40]) #It is the last valid "Index" as python starts to count from 0 i.e 41-1 = 40 is the last letter
+```
 
-##################################################################
-###PPA
+# PPA
 
-#PPA 1
+PPA 1
+```python
 print(1)
 print(2)
 print(3)
 print(4)
 print(5)
-
-#PPA 2
+```
+PPA 2
+```python
 print('*')
 print('**')
 print('***')
 print('****')
 print('*****')
-
-#PPA 3
+```
+PPA 3
+```python
 n = int(input())
 print(n*n)
-
-#PPA 4
+```
+PPA 4
+```python
 m = int(input())
 n = int(input())
 print(m+n)
-
-#PPA 5
+```
+PPA 5
+```python
 m = input()
 n = input()
 print(m,n)
-
-#PPA 6
+```
+PPA 6
+```python
 n = str(input())
 print(n[0:2])
-
-#PPA 7
+```
+PPA 7
+```python
 n = input()
 a = int(n[0])
 b = int(n[1])
@@ -371,23 +387,26 @@ c = int(n[2])
 d = int(n[3])
 e = int(n[4])
 print(a+b+c+d+e)
+```
 
-##################################################################
-###GrPA
+# GrPA
 
-#GrPA 1
+GrPA 1
+```python
 a = input()
 b = input()
 c = input()
 d = input()
 e = input()
 print(f'{a} {b} {c} {d} {e}.')
-
-#GrPA 2
+```
+GrPA 2
+```python
 n = str(input())
 print(n[-4:])
-
-#GrPA 3
+```
+GrPA 3
+```python
 n = str(input())
 a = int(n[0])
 b = int(n[2])
@@ -395,8 +414,9 @@ c = int(n[4])
 d = int(n[6])
 e = int(n[8])
 print(a*b*c*d*e)
-
-#GrPA 4
+```
+GrPA 4
+```python
 n = input()
 branch = n[0:2]
 degree = n[3:5]
@@ -408,14 +428,16 @@ print(degree)
 print(year)
 print(roll)
 print(inst)
-
-#GrPA 5
+```
+GrPA 5
+```python
 m = int(input())
 n = int(input())
 o = str(m**n)
 print(len(o))
-
-#GrPA 6
+```
+GrPA 6
+```python
 M = int(input())
 N = int(input())
 
@@ -428,3 +450,4 @@ def process(x,y):
 
 o = process(M,N)
 print(o)
+```
