@@ -2,26 +2,26 @@ Welcome to the notes wiki for course *Introduction to Programming in Python*
 
 Index:
 
-# Week 1
-https://github.com/Sudeeksha-i/Getting_started_with_python_iitm/wiki/Week1
-# Week 2
+Week 1 = https://github.com/Sudeeksha-i/Getting_started_with_python_iitm/wiki/Week1
 
-# Week 3
+Week 2
 
-# Week 4
+Week 3
 
-# Week 5
+Week 4
 
-# Week 6
+Week 5
 
-# Week 7
+Week 6
 
-# Week 8
+Week 7
 
-# Week 9
+Week 8
 
-# Week 10
+Week 9
 
-# Week 11
+Week 10
 
-# Week 12
+Week 11
+
+Week 12
