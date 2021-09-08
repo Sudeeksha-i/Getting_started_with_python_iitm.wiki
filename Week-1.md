@@ -365,7 +365,8 @@ print(b[40]) #It is the last valid "Index" as python starts to count from 0 i.e 
 
 # PPA
 
-PPA 1
+PPA 1:
+Print the first 5 positive integers in ascending order with one number in each line
 ```python
 print(1)
 print(2)
@@ -373,7 +374,16 @@ print(3)
 print(4)
 print(5)
 ```
-PPA 2
+PPA 2:
+Print the following pattern.
+```
+*
+**
+***
+****
+*****
+```
+There are no spaces between consecutive stars. There are no spaces at the end of each line.
 ```python
 print('*')
 print('**')
@@ -381,29 +391,34 @@ print('***')
 print('****')
 print('*****')
 ```
-PPA 3
+PPA 3:
+Accept an integer as input and print its square as output.
 ```python
 n = int(input())
 print(n*n)
 ```
-PPA 4
+PPA 4:
+Accept two integers as input and print their sum as output.
 ```python
 m = int(input())
 n = int(input())
 print(m+n)
 ```
-PPA 5
+PPA 5:
+Accept two words as input and print the two words after adding a space between them.
 ```python
 m = input()
 n = input()
 print(m,n)
 ```
-PPA 6
+PPA 6:
+Accept the registration number of a vehicle as input and print its state-code as output.
 ```python
 n = str(input())
 print(n[0:2])
 ```
-PPA 7
+PPA 7:
+Accept a five digit number as input and print the sum of its digits as output.
 ```python
 n = input()
 a = int(n[0])
@@ -416,7 +431,8 @@ print(a+b+c+d+e)
 
 # GrPA
 
-GrPA 1
+GrPA 1:
+Accept five words as input and print the sentence formed by these words after adding a space between consecutive words and a full stop at the end.
 ```python
 a = input()
 b = input()
@@ -425,12 +441,14 @@ d = input()
 e = input()
 print(f'{a} {b} {c} {d} {e}.')
 ```
-GrPA 2
+GrPA 2:
+Accept the date in DD-MM-YYYY format as input and print the year as output.
 ```python
 n = str(input())
 print(n[-4:])
 ```
-GrPA 3
+GrPA 3:
+Accept a sequence of five single digit numbers separated by commas as input. Print the product of all five numbers.
 ```python
 n = str(input())
 a = int(n[0])
@@ -440,7 +458,23 @@ d = int(n[6])
 e = int(n[8])
 print(a*b*c*d*e)
 ```
-GrPA 4
+GrPA 4:
+Assume that several IITs start offering online degrees across multiple branches. The email-id of a student is defined as follows:
+```branch_degree_year_roll@student.onlinedegree.institute.ac.in```
+
+For example, if the email-id is ```CS_BT_21_7412@student.onlinedegree.iitm.ac.in```, then this student is from the computer science branch, pursuing a BTech degree from IITM, starting from the year 2021, with 7412 as the roll number.
+
+branch, degree and year are codes of length two, while roll and  institute are codes of length four. Accept a student's email-id as input and print the following details, one item on each line:
+
+(1) Branch
+
+(2) Degree
+
+(3) Year
+
+(4) Roll number
+
+(5) Institute
 ```python
 n = input()
 branch = n[0:2]
@@ -454,25 +488,28 @@ print(year)
 print(roll)
 print(inst)
 ```
-GrPA 5
+GrPA 5:
+Accept two positive integers x and y as input. Print the number of digits in xy. You should be able to solve this problem using the concepts covered in week-1.
 ```python
 m = int(input())
 n = int(input())
 o = str(m**n)
 print(len(o))
 ```
-GrPA 6
+GrPA 6:
+Accept two positive integers M and N as input. There are two cases to consider:
+
+(1) If M < N, then print M as output.
+
+(2) If M >= N, subtract N from M. Call the difference M1. If M1 >= N, then subtract N from M1 and call the difference M2. Keep doing this operation until you reach a value k, such that, Mk <  N. You have to print the value of Mk as output. 
+
+You should be able to solve this problem using the concepts covered in week-1.
 ```python
 M = int(input())
 N = int(input())
-
-def process(x,y):
-    if (x < y):
-        return(x)
-    elif (x>=y):
-        z = x % y
-        return(z)
-
-o = process(M,N)
-print(o)
+if (M < N):
+   print(M)
+elif (M >= N):
+o = M % N
+   print(o)
 ```
