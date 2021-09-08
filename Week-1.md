@@ -1,11 +1,9 @@
-# Lec 1
+# Print Statements
 
 ```print()``` is the simplest command and shows us output in console
 ```python
 print("Hello World")
 ```
-
-# Lec 2
 
 We can have have various strings in same ```print()```
 ```python
@@ -17,7 +15,7 @@ Not just strings we can also include numbers and decimals too
 print(10, 20.5, "Hi")
 ```
 
-# Lec 3
+# Input Statements and Variables
 ```python
 print("Enter a number: ")
 ```
@@ -34,8 +32,7 @@ print(n+1)
 print(n+2)
 ```
 
-# Lec 4
-
+# Variables and Litrals
 Name is string (```str```)
 ```python
 print("Enter your name: ")
@@ -83,7 +80,7 @@ area = 3.14*r*r
 print("Area of the Entered Circle is", area)
 ```
 
-# Lec 5
+# Data Types
 ```python
 n=10 #it is an integer
 print(n)
@@ -119,7 +116,7 @@ print(type(l))
 print(type(l[1])) #l[1] is of class 'int'
 ```
 
-# Lec 6
+# Data Types continued
 
 *Use ```print(x, type(x))``` to check the value and datatype of x*
 
@@ -156,7 +153,7 @@ m = bool("0") #str '0' gives the bool value of 'True'
 n = bool("") #bool value in 'False'
 ```
 
-# Lec 7
+# Operators and Expressions
 ```python
 n = 3*2
 print(n) #prints '6'
@@ -188,7 +185,7 @@ m = 7
 o = l/m
 print(o) #o is float inspite l and m being int
 ```
-# Lec 8
+# Operators and Expressions continued
 
 Arithimetic Operators ```(+, -, *, /, //, %, **)```
 ```python
@@ -261,7 +258,7 @@ print(not(True)) #result = False
 print(not False) #result = True #the '()' is not mandatory
 ```
 
-# Lec 9
+# Introduction to Strings
 ```python
 s = "Coffee"
 t = "Bread"
@@ -304,7 +301,7 @@ print(g) #prints 38
 print(h) #prints 11
 ```
 
-# Lec 10
+# More on Strings
 Concatenation
 ```python
 s = "Good"
