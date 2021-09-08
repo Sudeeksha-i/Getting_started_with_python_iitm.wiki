@@ -187,12 +187,12 @@ l = 13
 m = 7
 o = l/m
 print(o) #o is float inspite l and m being int
-
+```
 ##################################################################
-###Lec 8
+# Lec 8
 
-##Arithimetic Operators (+, -, *, /, //, %, **)
-
+Arithimetic Operators (+, -, *, /, //, %, **)
+```python
 a = 3
 b = 2
 
@@ -209,11 +209,12 @@ print("Modulus", a % b) #result = 1
 
 print("Exponential", a ** b) #result = 9
 # gives the value of a power b.  i.e a^b
-#############################################
+```
 
-##Relational Operators (>, <, >=, <=, ==, !=)
-#Relational operators always giive 'bool' value
+Relational Operators (>, <, >=, <=, ==, !=)
 
+Relational operators always giive 'bool' value
+```python
 print("Greater than", 5 > 10) #result = False
 print("Greater than", 10 > 5) #result = True
 
@@ -233,29 +234,35 @@ print("Equal to", 5 ==50) #result = False
 
 print("Not equal to", 5 != 5) #result = False
 print("Not equal to", 5 != 50) #result = True
-##########################################
+```
 
-##Logical Operatiors (and, or, not)
+Logical Operatiors (and, or, not)
 
-# and = '*' (1*1=1, 1*0=0, 0*1=0, 0*0=0)
+
+and = '*' (1*1=1, 1*0=0, 0*1=0, 0*0=0)
+```python
 print(True and True) #result = True
 print(True and False) #result = False
 print(False and True) #result = False
 print(False and False) #result = False
+```
 
-# or = '+' (1+1=1, 1+0=1, 0+1=1, 0+0=0)
+or = '+' (1+1=1, 1+0=1, 0+1=1, 0+0=0)
+```python
 print(True or True) #result = True
 print(True or False) #result = True
 print(False or True) #result = True
 print(False or False) #result = False
+```
 
-# not = inverse
+not = inverse
+```python
 print(not(True)) #result = False
 print(not False) #result = True #the '()' is not mandatory
+```
 
-##################################################################
-###Lec 9
-
+# Lec 9
+```python
 s = "Coffee"
 t = "Bread"
 
@@ -282,18 +289,19 @@ print(a+b) #prints 47. Does not print 11 as 'a' and 'b' are one letter strings.
 c = int(a)
 d = int(b)
 print(c+d) #prints 11 after changeing datatype
-
-#example
+```
+Example
+```python
 e = z[3]
 f = z[8]
 g = int(e+f)
 h = ((int(e)) + (int(f)))
 print(g) #prints 38
 print(h) #prints 11
+```
 
-##################################################################
-###Lec 10
-
+# Lec 10
+```python
 s = "Good"
 print(s*5) #prints 'Good' 5 times in catenation
 print(s[0]*5) #prints 'G' 5 times
@@ -313,27 +321,36 @@ print("applea" > "appleb") #Result = False
 
 print("abcde" > "abcdef") #Result = False
 #After abcde, computer compares 'f' with 'None' and as f can't be less than 'None' value comes as false
+```
 
+Example of indexing
+```python
 a = 'python'
-#indexing
+```
+Indexing
+```python
 print(a[0]) #prints p
 print(a[1]) #prints y
 print(a[2]) #prints t
 print(a[3]) #prints h
 print(a[4]) #prints o
 print(a[5]) #prints n
-
-#negative indexing
+```
+Negative Indexing
+```python
 print(a[-1]) #prints n
 print(a[-2]) #prints o
 print(a[-3]) #prints h
 print(a[-4]) #prints t
 print(a[-5]) #prints y
 print(a[-6]) #prints p
-
+```
+```python
 b = 'ancawoqhmxwrhfdacvribvyreaugiafcwniamghia'
 print(b[100]) #shows error "IndexError: string index out of range" as 100 letter not there
-
+```
+len(x) displays the length of variable x
+```python
 print(len(b)) #prints total number of letters in b i.e 41
 
 print(b[40]) #It is the last valid "Index" as python starts to count from 0 i.e 41-1 = 40 is the last letter
